@@ -26,3 +26,17 @@
         point_of_view: 10
         factual_honesty: 10
       issues: []
+- date: "2026-11-08"
+  keyword: "content marketing for ecommerce Bangladesh"
+  file: "2026-11-08-content-marketing-for-ecommerce-bangladesh-practical-guide.md"
+  passes_run: 1
+  pass_details:
+    - pass: 1
+      average_score: 10.0
+      scores:
+        seo_structure: 10
+        humanization: 10
+        faq_depth: 10
+        point_of_view: 10
+        factual_honesty: 10
+      issues: []
