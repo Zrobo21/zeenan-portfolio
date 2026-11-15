@@ -40,3 +40,17 @@
         point_of_view: 10
         factual_honesty: 10
       issues: []
+- date: "2026-11-15"
+  keyword: "how to write SEO friendly blog posts"
+  file: "2026-11-15-how-to-write-seo-friendly-blog-posts-that-rank.md"
+  passes_run: 1
+  pass_details:
+    - pass: 1
+      average_score: 9.2
+      scores:
+        seo_structure: 9
+        humanization: 9
+        faq_depth: 9
+        point_of_view: 9
+        factual_honesty: 10
+      issues: []
