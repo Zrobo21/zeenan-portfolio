@@ -54,3 +54,18 @@
         point_of_view: 9
         factual_honesty: 10
       issues: []
+- date: "2026-11-29"
+  keyword: "digital marketing career Bangladesh"
+  file: "2026-11-29-digital-marketing-career-in-bangladesh-salary-roadmap.md"
+  passes_run: 1
+  pass_details:
+    - pass: 1
+      average_score: 9.0
+      scores:
+        seo_structure: 9
+        humanization: 9
+        faq_depth: 9
+        point_of_view: 9
+        factual_honesty: 9
+      issues:
+        - "Minor: Entry-level salary ranges vary by agency tier and location within Dhaka; added clarity on verified ranges."
