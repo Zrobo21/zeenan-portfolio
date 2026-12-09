@@ -69,3 +69,26 @@
         factual_honesty: 9
       issues:
         - "Minor: Entry-level salary ranges vary by agency tier and location within Dhaka; added clarity on verified ranges."
+- date: "2026-12-09"
+  keyword: "best free SEO tools for beginners"
+  file: "2026-12-09-best-free-seo-tools-for-beginners-tested-guide.md"
+  passes_run: 1
+  pass_details:
+    - pass: 1
+      average_score: 9.4
+      scores:
+        seo_structure: 10
+        humanization: 9
+        faq_depth: 9
+        point_of_view: 9
+        factual_honesty: 10
+      issues: []
+- date: "2026-12-09"
+  keyword: "how to increase website traffic organically"
+  file: "2026-12-09-how-to-increase-website-traffic-organically-step-by-step.md"
+  passes_run: 1
+  pass_details:
+    - pass: 1
+      average_score: 0.0
+      issues:
+        - "editor pass failed to parse, previous draft kept"
