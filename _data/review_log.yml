@@ -92,3 +92,27 @@
       average_score: 0.0
       issues:
         - "editor pass failed to parse, previous draft kept"
+- date: "2026-12-13"
+  keyword: "Instagram marketing tips for local brands"
+  file: "2026-12-13-instagram-marketing-tips-for-local-brands-that-drive-sales.md"
+  passes_run: 1
+  pass_details:
+    - pass: 1
+      average_score: 0.0
+      issues:
+        - "editor pass failed to parse, previous draft kept"
+- date: "2026-12-13"
+  keyword: "what is NSDA digital marketing certification"
+  file: "2026-12-13-what-is-nsda-digital-marketing-certification.md"
+  passes_run: 1
+  pass_details:
+    - pass: 1
+      average_score: 8.8
+      scores:
+        seo_structure: 9
+        humanization: 9
+        faq_depth: 7
+        point_of_view: 9
+        factual_honesty: 10
+      issues:
+        - "FAQ depth is slightly thin with only 5 questions answered in minimal two-sentence blocks; adding a 6th question and expanding each response to 3-4 detailed sentences provides much stronger value."
